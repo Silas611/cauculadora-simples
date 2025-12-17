@@ -1,0 +1,68 @@
+nome=input(' Olá futuro matemático, qual o seu nome?') 
+print('Seja bem Vindo,{}!'.format(nome))
+
+print('Vamos fazer alguns cáuculos!')
+n1=float(input('digite um número'))
+n2=float(input('digite outro'))
+s=n1+n2
+print(' O resultado da soma entre {} e {} é igual a{} '.format(n1,n2,s))
+
+print('Vamos fazer outros cáuculos!')
+n1=float(input('digite um número'))
+n2=float(input('digite outro'))
+d=n1-n2
+print(' O resultado da subtração entre{} e {} é igual a{} '.format(n1,n2,d))
+
+num=int(input('digite um numero para ver sua tabuada: '))
+print('{} x {:2}= {}'.format(num,1,num*1))
+print('{} x {:2}= {}'.format(num,2,num*2))
+print('{} x {:2}= {}'.format(num,3,num*3))
+print('{} x {:2}= {}'.format(num,4,num*4))
+print('{} x {:2}= {}'.format(num,5,num*5))
+print('{} x {:2}= {}'.format(num,6,num*6))
+print('{} x {:2}= {}'.format(num,7,num*7))
+print('{} x {:2}= {}'.format(num,8,num*8))
+print('{} x {:2}= {}'.format(num,9,num*9))
+print('{} x {}= {}'.format(num,10,num*10))
+
+print('Vamos fazer outros cáuculos!')
+n1=float(input('digite um número'))
+n2=float(input('digite outro'))
+q=n1/n2
+print(' O resultado da divisão entre{} e {} é igual a{} '.format(n1,n2,q))
+
+print('Vamos fazer outros cáuculos!')
+n1=float(input('digite um número'))
+n2=float(input('digite outro'))
+r=n1%n2
+print(' O o resto da divisão entre{} e {} é igual a{} '.format(n1,n2,r))
+
+print('Vamos fazer outros cáuculos!')
+n1=float(input('digite um número'))
+n2=float(input('digite outro'))
+i=n1**n2
+print(' O o resto da divisão entre{} e {} é igual a{} '.format(n1,n2,i))
+
+print('Vamos fazer mais cáuculos!')
+n1=float(input('digite um número'))
+print('Sua raiz quadrada é {}'.format(n1**(1/2)))
+
+print('Vamos cucular a média entre algumas notas!')
+n1=int(input('digite uma nota: '))
+n2=int(input('digite mais uma nota: '))
+n3=int(input('digite outra nota: '))
+print('A média entre essas 3 notas é {}'.format((n1+n2+n3)/3))
+
+print('Vamos converter mediadas')
+medida=float(input('Uma distancia em metros: '))
+cm=medida*100
+mm=medida*1000
+print('A medida de {}m corresponde a {}cm e {}mm.'.format(medida,cm,mm))
+
+print('Vamos pintar uma parede!!!')
+larg=float(input('largura da parede: '))
+alt=float(input('altura da parede: '))
+área=larg*alt
+print('Sua parede tem dimensão de {}x{} e sua área é de {}m².'.format(larg,alt,área))
+tinta=área/2
+print('Para pintar essa parede você prescirará de {}litros.'.format(tinta))
